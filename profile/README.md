@@ -8,7 +8,6 @@ We welcome submissions from those engaged in making computing more solid-state.
 
 * [Publications](https://urbitsystems.tech/)
 * [Store by West Martian](https://ustj.square.site/shop/ustj-books/9)
-* [Forum](https://journal.urbitsystems.tech/forum)
 * [𝕏](https://x.com/UrbitSTJ)
 
 USTJ's sponsors have included [Urbit Foundation](https://urbit.org/) (founding sponsor, 2024) and [Groundwire Foundation](https://groundwire.io/) (2025–present).
